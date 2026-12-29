@@ -1,0 +1,14 @@
+File: data/official-tables/mext.csv
+Source: 日本食品標準成分表（八訂）増補2023年, 文部科学省 (MEXT)
+Version: 8th revised edition, 2023 supplement
+Source URL: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
+
+License: MEXT terms of use: reuse allowed with attribution
+License URL: https://www.mext.go.jp/b_menu/1351168.htm
+
+Credit to include when you reuse this file:
+Source: Ministry of Education, Culture, Sports, Science and Technology (MEXT), Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement. Selection and layout by Daylory.
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

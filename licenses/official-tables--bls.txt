@@ -1,0 +1,14 @@
+File: data/official-tables/bls.csv
+Source: Bundeslebensmittelschlüssel (BLS), Max Rubner-Institut
+Version: 4.0 (2025)
+Source URL: https://blsdb.de/
+
+License: CC BY 4.0
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+Credit to include when you reuse this file:
+Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 – Deutsche Nährstoffdatenbank. Karlsruhe. DOI: 10.25826/Data20251217-134202-0
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

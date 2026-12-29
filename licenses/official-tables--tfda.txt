@@ -1,0 +1,14 @@
+File: data/official-tables/tfda.csv
+Source: 食品營養成分資料集, 衛生福利部食品藥物管理署 (Taiwan FDA)
+Version: data.gov.tw/dataset/8543 (12/2026)
+Source URL: https://data.gov.tw/dataset/8543
+
+License: Open Government Data License, version 1.0 (Taiwan)
+License URL: https://data.gov.tw/license
+
+Credit to include when you reuse this file:
+Taiwan Food and Drug Administration, Food Nutrient Database (data.gov.tw/dataset/8543). Provided under the Open Government Data License, version 1.0.
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

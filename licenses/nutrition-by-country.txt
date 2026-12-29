@@ -1,0 +1,14 @@
+File: data/nutrition-by-country.csv
+Source: Open Food Facts, Open Food Facts contributors
+Version: Daylory catalog 34
+Source URL: https://world.openfoodfacts.org
+
+License: ODbL 1.0
+License URL: https://opendatacommons.org/licenses/odbl/1-0/
+
+Credit to include when you reuse this file:
+Contains information from Open Food Facts, made available under the Open Database License (ODbL) 1.0. Derived values by Daylory.
+
+Changes made to the original: Medians per food and country, one vote per brand. If you publish an adapted database, share it under the ODbL too.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

@@ -1,0 +1,14 @@
+File: data/official-tables/cofid.csv
+Source: McCance and Widdowson’s Composition of Foods Integrated Dataset (CoFID), Public Health England
+Version: 2021
+Source URL: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+
+License: Open Government Licence v3.0
+License URL: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Credit to include when you reuse this file:
+Contains public sector information licensed under the Open Government Licence v3.0. Public Health England, McCance and Widdowson’s Composition of Foods Integrated Dataset 2021.
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

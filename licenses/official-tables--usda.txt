@@ -1,0 +1,14 @@
+File: data/official-tables/usda.csv
+Source: USDA FoodData Central, SR Legacy, U.S. Department of Agriculture, Agricultural Research Service
+Version: April 2018
+Source URL: https://fdc.nal.usda.gov/
+
+License: CC0 1.0
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+Credit to include when you reuse this file:
+U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (April 2018). fdc.nal.usda.gov
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

@@ -1,0 +1,14 @@
+File: data/foods-ciqual.csv
+Source: Table Ciqual 2025, ANSES
+Version: 2025 (19/11/2025)
+Source URL: https://ciqual.anses.fr/
+
+License: Licence Ouverte Etalab 2.0
+License URL: https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+
+Credit to include when you reuse this file:
+ANSES. Table de composition nutritionnelle des aliments Ciqual 2025, 19/11/2025. DOI 10.57745/RDMHWY
+
+Changes made to the original: Selected foods and nutrients. Values copied without changes; English food names added.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.

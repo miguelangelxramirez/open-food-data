@@ -1,0 +1,14 @@
+File: data/official-tables/taco.csv
+Source: Tabela Brasileira de Composição de Alimentos (TACO), NEPA, UNICAMP
+Version: 4th edition, 2011
+Source URL: https://nepa.unicamp.br/publicacoes/tabela-taco-excel/
+
+License: Reproduction allowed with attribution
+License URL: https://nepa.unicamp.br/wp-content/uploads/sites/27/2023/10/taco_4_edicao_ampliada_e_revisada.pdf
+
+Credit to include when you reuse this file:
+NEPA/UNICAMP. Tabela Brasileira de Composição de Alimentos (TACO), 4.ª edição revisada e ampliada. Campinas, 2011.
+
+Changes made to the original: Selected foods. Values copied without changes; English food names, the equivalence note and the single-formula energy column added by Daylory.
+
+This notice covers only the file named above. The source organization does not endorse Daylory or this repository.
